@@ -25,12 +25,9 @@ Open `notebooks/ROGII_Wellbore_Geology_Prediction_AI_Project.ipynb` in Google Co
 
 The notebook first tries to use `dataset/train` and `dataset/test`. If the dataset is missing, it tries to download from Kaggle using the competition slug `rogii-wellbore-geology-prediction`. Kaggle credentials are required if you want the real dataset. If credentials are unavailable, the notebook creates a tiny synthetic dataset so the pipeline can still be tested end-to-end. Do not report synthetic metrics as final results.
 
-Cite:
-@misc{rogii-wellbore-geology-prediction,
-    author = {Igor Kuvaev and Rafael Aguilar and John Granmayeh and Ryan Holbrook and María Cruz and Ashley Oldacre},
-    title = {ROGII - Wellbore Geology Prediction},
-    year = {2026},
-    howpublished = {\url{https://kaggle.com/competitions/rogii-wellbore-geology-prediction}},
-    note = {Kaggle}
-}
+
+## References
+Kuvaev, I., Aguilar, R., Granmayeh, J., Holbrook, R., Cruz, M., & Oldacre, A. (2026). 
+*ROGII - Wellbore Geology Prediction*. Kaggle. 
+https://kaggle.com/competitions/rogii-wellbore-geology-prediction
 
